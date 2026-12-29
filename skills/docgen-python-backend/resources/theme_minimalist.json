@@ -1,0 +1,22 @@
+{
+  "name": "minimalist",
+  "colors": {
+    "primary": "#A6218C",
+    "accent": "#0F766E",
+    "dark_bg": "#190716",
+    "dark_card": "#260D22",
+    "surface": "#F8F7FA",
+    "hairline": "#E6E6EC",
+    "ink": "#111116",
+    "slate": "#52525E",
+    "muted": "#8A8A96",
+    "white": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Roboto",
+    "mono": "JetBrains Mono"
+  },
+  "background_style": "minimalist_white",
+  "art_direction_prompt": "clean Swiss minimalist editorial photography, soft natural studio lighting, generous negative space, muted neutral tones with subtle magenta accents"
+}

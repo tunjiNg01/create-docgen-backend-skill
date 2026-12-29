@@ -1,0 +1,28 @@
+{
+  "name": "create-docgen-backend-skill",
+  "version": "1.0.0",
+  "description": "Install the docgen-python-backend AI agent skill (FastAPI + LiteLLM + PPTX/DOCX/XLSX/PDF + Visual QA loop)",
+  "bin": {
+    "create-docgen-backend-skill": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "keywords": [
+    "ai-agent",
+    "agent-skill",
+    "antigravity",
+    "python",
+    "fastapi",
+    "litellm",
+    "pptx",
+    "pdf",
+    "docx",
+    "xlsx"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
