@@ -12,8 +12,8 @@ if (args.includes("--help") || args.includes("-h")) {
 create-docgen-backend-skill — Install the docgen-python-backend AI agent skill
 
 Usage:
-  npx github:<YOUR_USERNAME>/create-docgen-backend-skill            Install into ./.agents/skills/ (current project)
-  npx github:<YOUR_USERNAME>/create-docgen-backend-skill --global   Install into ~/.gemini/config/skills/ (all projects)
+  npx github:tunjiNg01/create-docgen-backend-skill            Install into ./.agents/skills/ (current project)
+  npx github:tunjiNg01/create-docgen-backend-skill --global   Install into ~/.gemini/config/skills/ (all projects)
 
 Options:
   -g, --global   Install globally across all local projects

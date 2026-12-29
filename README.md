@@ -8,17 +8,17 @@ A reusable AI agent skill that teaches coding agents how to design, scaffold, an
 
 ### Install into your current project (`.agents/skills/`)
 ```bash
-npx github:<YOUR_USERNAME>/create-docgen-backend-skill
+npx github:tunjiNg01/create-docgen-backend-skill
 ```
 
 ### Install globally across all local projects (`~/.gemini/config/skills/`)
 ```bash
-npx github:<YOUR_USERNAME>/create-docgen-backend-skill --global
+npx github:tunjiNg01/create-docgen-backend-skill --global
 ```
 
 ### Or install with the open Skills CLI
 ```bash
-npx skills add <YOUR_USERNAME>/create-docgen-backend-skill
+npx skills add tunjiNg01/create-docgen-backend-skill
 ```
 
 ---
